@@ -1,0 +1,8 @@
+path: D:/Workspace/AI Training/Projects/Transform 2D Blueprints/dataset
+
+train: images/train
+val: images/val
+
+names:
+    0: wall
+    1: room
